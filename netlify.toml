@@ -4,7 +4,7 @@
   base = "frontend"
   publish = "dist"
   command = "npm run build"
-  environment = { NODE_VERSION = "22" }
+  environment = { NODE_VERSION = "22", VITE_API_BASE_URL = "https://mcq-exam-portal-api.onrender.com" }
 
 [[redirects]]
   from = "/*"
